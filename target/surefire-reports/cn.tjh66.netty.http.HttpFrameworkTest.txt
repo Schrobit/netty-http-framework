@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: cn.tjh66.netty.http.HttpFrameworkTest
+-------------------------------------------------------------------------------
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.899 s -- in cn.tjh66.netty.http.HttpFrameworkTest
